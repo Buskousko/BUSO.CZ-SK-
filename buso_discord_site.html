@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUSO.CZ/SK - Gaming Komunita</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(90deg, #6a0dad, #4b0082);
+      padding: 80px 20px;
+      text-align: center;
+      animation: fadeInDown 1.2s ease;
+    }
+    header img {
+      width: 150px;
+      height: auto;
+      margin-bottom: 20px;
+      animation: fadeInDown 1.5s ease;
+      filter: drop-shadow(0 0 20px #b366ff) drop-shadow(0 0 40px #6a0dad);
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin: 0;
+      animation: glow 2s infinite alternate;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+      color: #ddd;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #fff;
+      color: #4b0082;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(106, 13, 173, 0.7);
+    }
+    .btn:hover {
+      background: #6a0dad;
+      color: #fff;
+      transform: scale(1.05);
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeInUp 1s ease;
+    }
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #b366ff;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(179, 102, 255, 0.3);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(179, 102, 255, 0.6);
+    }
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* Animácie */
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #b366ff, 0 0 30px #6a0dad; }
+      to { text-shadow: 0 0 20px #fff, 0 0 30px #b366ff, 0 0 40px #6a0dad; }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="Screenshot 2025-08-30 184509.png" alt="BUSO Logo">
+    <h1>BUSO.CZ/SK</h1>
+    <p>Gaming & Komunitný Discord Server</p>
+    <a href="https://discord.gg/qv7QGS4BQU" target="_blank" class="btn">🎮 Pridať sa na server</a>
+  </header>
+
+  <section id="about">
+    <h2>O nás</h2>
+    <p>BUSO.CZ/SK je moderný herný Discord server pre CZ/SK komunitu. Nájdeš tu priateľov, s ktorými môžeš hrať, pokecať a zabaviť sa. Pridaj sa a buď súčasťou skvelej komunity!</p>
+  </section>
+
+  <section id="features">
+    <h2>Prečo sa pridať?</h2>
+    <div class="features">
+      <div class="card">✅ Aktívna komunita</div>
+      <div class="card">🎮 Herné miestnosti a turnaje</div>
+      <div class="card">🎤 Voice chat a zábava</div>
+      <div class="card">🚀 Eventy a súťaže</div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <h2>Pravidlá</h2>
+    <p>1️⃣ Rešpektuj ostatných členov.<br>
+       2️⃣ Žiadny spam, rasizmus alebo toxicita.<br>
+       3️⃣ Dodržuj pravidlá Discordu.<br>
+       4️⃣ Buď aktívny a zabávaj sa! 🎉</p>
+  </section>
+
+  <section id="invite">
+    <h2>Pridaj sa k nám</h2>
+    <p>Stačí kliknúť na tlačidlo a pridať sa na náš server.</p>
+    <a href="https://discord.gg/qv7QGS4BQU" target="_blank" class="btn">👉 Pridať sa na BUSO.CZ/SK</a>
+  </section>
+
+  <footer>
+    &copy; 2025 BUSO.CZ/SK | Všetky práva vyhradené
+  </footer>
+</body>
+</html>
